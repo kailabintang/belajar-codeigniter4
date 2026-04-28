@@ -26,11 +26,17 @@
                 <span>Produk</span>
             </a>
         </li><!-- End Produk Nav --> 
+        <?php
+        }
+        ?>
+        <li class="nav-item">
+        <a class="nav-link <?= (uri_string() == 'profil') ? '' : 'collapsed' ?>" 
+        href="/profil">
+        <i class="bi bi-person"></i>
+        <span>Profile</span>
+        </a>
+        </li>
         
-        <!-- munculkan menu produk -->    
-      <?php
-      }
-      ?>
     </ul>
 
 </aside><!-- End Sidebar-->

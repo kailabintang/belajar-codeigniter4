@@ -8,4 +8,15 @@ class Home extends BaseController
     {
         return view('v_home');
     }
+
+    //Method Profil
+    public function profil()
+    {
+        // if (!session()->get('isLoggedIn')) {
+        //     return redirect()->to('/login');
+        // }
+        dd(session()->get('isLoggedIn'));
+
+        return view('v_profil');
+    }
 }
