@@ -32,13 +32,6 @@ class AuthController extends BaseController
 
         $dataUser = $this->userModel ->where(['username' => $username])->first();
 
-        // $dataUser = [
-        //     'username' => 'kaila', 
-        //     'password' => '202cb962ac59075b964b07152d234b70', 
-        //     'role' => 'admin',
-        //     'email' => 'kailaabintang@gmail.com'
-        //     ]; // passw 123
-
         if ($dataUser) {
 	        if (password_verify($password, $dataUser['password'])) {
                 session()->set([
